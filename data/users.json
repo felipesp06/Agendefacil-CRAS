@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1",
+    "cpf": "00000000000",
+    "birth": "1990-01-01",
+    "name": "Usuário Teste",
+    "lastname": "Silva",
+    "street": "Rua Principal",
+    "district": "Centro"
+  }
+]
